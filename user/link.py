@@ -15,7 +15,7 @@ def beet_default(ctx: Context) -> None:
 
 	# Download all loot tables
 	vanilla = Vanilla(ctx)
-	for leave in leaves.keys():
+	for leave in leaves:
 		leaves[leave] = vanilla.data["minecraft"].loot_tables[f"blocks/{leave}_leaves"].data
 
 	# Get the multiplied pool from oak_leaves.json
